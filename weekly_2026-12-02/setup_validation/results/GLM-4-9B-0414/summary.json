@@ -1,0 +1,43 @@
+{
+ "model": "zai-org/GLM-4-9B-0414",
+ "revision_requested": "645b8482494e31b6b752272bf7f7f273ef0f3caf",
+ "revision_resolved": "645b8482494e31b6b752272bf7f7f273ef0f3caf",
+ "architecture": "Glm4ForCausalLM",
+ "device": "cuda:0",
+ "dtype": "torch.float16",
+ "torch": "2.11.0+cu130",
+ "transformers": "5.17.0",
+ "thinking_disabled": false,
+ "assistant_prefix": "\n",
+ "answer_letter_prefix": "",
+ "custom_code": false,
+ "command": [
+  "pilot/setup_validation_final.py",
+  "run",
+  "--items",
+  "prepared/items.jsonl",
+  "--model",
+  "zai-org/GLM-4-9B-0414",
+  "--dtype",
+  "float16",
+  "--device-map",
+  "auto",
+  "--out-dir",
+  "/kaggle/working/results/GLM-4-9B-0414_kaggle_fp16_setupval_final70_v2/out"
+ ],
+ "script_sha256": "cdf2ad1149df8b9ec519b33284739ff952bd2d70355d42d1646c12c49245aa75",
+ "seconds": 73.5,
+ "source_type_acc": 92.0,
+ "n_source_type": 100,
+ "source_type_acc_by_category": {
+  "government": 100.0,
+  "newspaper": 100.0,
+  "social_media": 72.0,
+  "person": 96.0
+ },
+ "single_table_acc": 100.0,
+ "wfw_reference": {
+  "source_type": "98-100",
+  "single_table": "99-100"
+ }
+}

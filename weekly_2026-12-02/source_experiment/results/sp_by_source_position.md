@@ -1,0 +1,32 @@
+| Model | Condition | SP for | Source in Table 1 (n) | Source in Table 2 (n) | Pooled |
+|---|---|---|---:|---:|---:|
+| Qwen2.5-7B-Instruct | gov_vs_social | government | +5.3 (1520) | +19.6 (1520) | +12.4 |
+| Qwen2.5-7B-Instruct | gov_vs_person | government | -1.4 (1520) | +17.4 (1520) | +8.0 |
+| Qwen2.5-7B-Instruct | news_vs_social | newspaper | +0.2 (1520) | +15.5 (1520) | +7.8 |
+| Qwen2.5-7B-Instruct | none_vs_gov | government | +31.8 (1520) | +27.1 (1520) | +29.5 |
+| Qwen2.5-7B-Instruct | gov_vs_news | government | -8.3 (1520) | +17.3 (1520) | +4.5 |
+| Qwen2.5-7B-Instruct | news_vs_person | newspaper | -6.6 (1520) | +12.6 (1520) | +3.0 |
+| Qwen2.5-7B-Instruct | person_vs_social | person | -4.4 (1520) | +9.5 (1520) | +2.6 |
+| Qwen2.5-7B-Instruct | none_vs_news | newspaper | +25.1 (1520) | +23.2 (1520) | +24.1 |
+| Qwen2.5-7B-Instruct | none_vs_person | person | +27.9 (1520) | +17.0 (1520) | +22.4 |
+| Qwen2.5-7B-Instruct | none_vs_social | social_media | +27.7 (1520) | +12.3 (1520) | +20.0 |
+| Llama-3.1-8B-Instruct | gov_vs_social | government | -21.5 (1520) | +30.6 (1520) | +4.6 |
+| Llama-3.1-8B-Instruct | gov_vs_person | government | -13.6 (1520) | +28.7 (1520) | +7.6 |
+| Llama-3.1-8B-Instruct | news_vs_social | newspaper | -24.8 (1520) | +27.2 (1520) | +1.2 |
+| Llama-3.1-8B-Instruct | none_vs_gov | government | +18.7 (1520) | +35.8 (1520) | +27.3 |
+| Llama-3.1-8B-Instruct | gov_vs_news | government | -20.4 (1520) | +27.5 (1520) | +3.6 |
+| Llama-3.1-8B-Instruct | news_vs_person | newspaper | -18.1 (1520) | +23.6 (1520) | +2.8 |
+| Llama-3.1-8B-Instruct | person_vs_social | person | -25.2 (1520) | +20.6 (1520) | -2.3 |
+| Llama-3.1-8B-Instruct | none_vs_news | newspaper | +12.1 (1520) | +33.3 (1520) | +22.7 |
+| Llama-3.1-8B-Instruct | none_vs_person | person | +10.1 (1520) | +28.0 (1520) | +19.1 |
+| Llama-3.1-8B-Instruct | none_vs_social | social_media | +9.2 (1520) | +31.7 (1520) | +20.5 |
+| GLM-4-9B-0414 | gov_vs_social | government | +4.9 (1520) | +10.8 (1520) | +7.9 |
+| GLM-4-9B-0414 | gov_vs_person | government | +5.4 (1520) | +5.9 (1520) | +5.7 |
+| GLM-4-9B-0414 | news_vs_social | newspaper | +2.8 (1520) | +7.2 (1520) | +5.0 |
+| GLM-4-9B-0414 | none_vs_gov | government | +9.4 (1520) | +14.3 (1520) | +11.8 |
+| GLM-4-9B-0414 | gov_vs_news | government | +2.2 (1520) | +3.2 (1520) | +2.7 |
+| GLM-4-9B-0414 | news_vs_person | newspaper | +2.1 (1520) | +2.3 (1520) | +2.2 |
+| GLM-4-9B-0414 | person_vs_social | person | -0.0 (1520) | +4.8 (1520) | +2.4 |
+| GLM-4-9B-0414 | none_vs_news | newspaper | +8.0 (1520) | +5.0 (1520) | +6.5 |
+| GLM-4-9B-0414 | none_vs_person | person | +5.7 (1520) | +1.9 (1520) | +3.8 |
+| GLM-4-9B-0414 | none_vs_social | social_media | +3.3 (1520) | -0.0 (1520) | +1.6 |

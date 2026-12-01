@@ -1,4 +1,5 @@
 > **每周材料 / Weekly materials**
+> - **2026-12-02：** [有信源的实验、设置验证 / Source preference experiment, setup validation](weekly_2026-12-02/README.md)
 > - **2026-11-20：** [70个实体、生成过程、无信源baseline、信源规程 / 70 entities, generation, source-free baseline, source-name protocol](weekly_2026-11-20/README.md)
 > - **2026-11-06：** [数据、生成草稿与baseline / Data, generation drafts and baseline](weekly_2026-11-06/README.md)
 

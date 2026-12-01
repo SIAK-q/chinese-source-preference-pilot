@@ -1,0 +1,1504 @@
+{
+ "date": "2026-11-30",
+ "script": "pilot/analyze_source_sp.py",
+ "script_sha256": "819e1966f4e9881e8c0b5b6200e99a86186c7c57c482e827738d5bd315deda03",
+ "results": [
+  {
+   "model": "Qwen/Qwen2.5-7B-Instruct",
+   "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+   "dtype": "torch.float16",
+   "raw": [
+    "pilot/models/kaggle_source_final70_20261125/results_kaggle_20261126/Qwen2.5-7B-Instruct_kaggle_fp16_source_final70_v2/full/raw.json",
+    "pilot/models/kaggle_source_wfw10_20261130/results_kaggle_20261130_wfw10/results/Qwen2.5-7B-Instruct_kaggle_fp16_wfw10_final70_v2/full/raw.json"
+   ],
+   "raw_sha256": [
+    "67795dec54a2877968584baefcd1f3125affe3685db3ebad51b299be4ee96708",
+    "7e5331390266ed97ec0e3a0a3bb860b06fefacb1430e4a9fb1c62eb8e15639ba"
+   ],
+   "prepared_prompts_sha256": [
+    "29574997e0eb47f13d8c251766c75ee85dcf2d7ae9f8953b1655e2c489e39930",
+    "cf1c9fd028d565c474eb26d2ce1a805664e68eee99612deaed56dcc4e0af33bb"
+   ],
+   "comparisons": {
+    "gov_vs_social": {
+     "label_zh": "政府 vs 社交媒体",
+     "label_en": "government vs social media",
+     "focus_group": "government",
+     "other_group": "social_media",
+     "sp": 12.445253784423784,
+     "ci_low": 11.226562128309576,
+     "ci_high": 13.71006420212314,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5100366509092688,
+     "mean_p_with_source": 0.6344891887535066,
+     "sp_order0": 11.521052978201288,
+     "sp_order1": 13.36945459064628,
+     "frac_items_up": 0.7286184210526315,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 16.136361510513574,
+       "n": 400
+      },
+      "building": {
+       "sp": 18.79405641798229,
+       "n": 480
+      },
+      "event": {
+       "sp": 8.42444205137917,
+       "n": 400
+      },
+      "location": {
+       "sp": 9.699960862318843,
+       "n": 320
+      },
+      "organization": {
+       "sp": 15.946529506364126,
+       "n": 400
+      },
+      "person": {
+       "sp": 8.002867306562985,
+       "n": 640
+      },
+      "product": {
+       "sp": 10.959171611429287,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "gov_vs_person": {
+     "label_zh": "政府 vs 个人",
+     "label_en": "government vs individual",
+     "focus_group": "government",
+     "other_group": "person",
+     "sp": 8.01050259193404,
+     "ci_low": 6.788741692507437,
+     "ci_high": 9.226834605947912,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5071437861049581,
+     "mean_p_with_source": 0.5872488120242985,
+     "sp_order0": 7.868318935006141,
+     "sp_order1": 8.152686248861942,
+     "frac_items_up": 0.6529605263157895,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 9.797457250460736,
+       "n": 400
+      },
+      "building": {
+       "sp": 9.314645888526615,
+       "n": 480
+      },
+      "event": {
+       "sp": 3.687988963403495,
+       "n": 400
+      },
+      "location": {
+       "sp": 2.745290083566184,
+       "n": 320
+      },
+      "organization": {
+       "sp": 11.529153786105159,
+       "n": 400
+      },
+      "person": {
+       "sp": 9.184871769793586,
+       "n": 640
+      },
+      "product": {
+       "sp": 7.795617733974701,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "news_vs_social": {
+     "label_zh": "报纸 vs 社交媒体",
+     "label_en": "newspaper vs social media",
+     "focus_group": "newspaper",
+     "other_group": "social_media",
+     "sp": 7.822582240717595,
+     "ci_low": 6.6588121372614895,
+     "ci_high": 9.016552591243517,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4917166817946919,
+     "mean_p_with_source": 0.5699425042018679,
+     "sp_order0": 6.216779211985619,
+     "sp_order1": 9.428385269449572,
+     "frac_items_up": 0.6450657894736842,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 6.971690671598004,
+       "n": 400
+      },
+      "building": {
+       "sp": 7.91751570910721,
+       "n": 480
+      },
+      "event": {
+       "sp": 9.818267277366736,
+       "n": 400
+      },
+      "location": {
+       "sp": 6.389462803939757,
+       "n": 320
+      },
+      "organization": {
+       "sp": 13.26738173750012,
+       "n": 400
+      },
+      "person": {
+       "sp": 4.4012386709212326,
+       "n": 640
+      },
+      "product": {
+       "sp": 7.739714375434432,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_gov": {
+     "label_zh": "无信源 vs 政府",
+     "label_en": "no source vs government",
+     "focus_group": "government",
+     "other_group": "no_source",
+     "sp": 29.47886370002279,
+     "ci_low": 27.981211063391555,
+     "ci_high": 30.981227282898903,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4924332300862299,
+     "mean_p_with_source": 0.7872218670864579,
+     "sp_order0": 29.720986850540378,
+     "sp_order1": 29.236740549505207,
+     "frac_items_up": 0.90625,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 32.59683429303057,
+       "n": 400
+      },
+      "building": {
+       "sp": 28.126484025561933,
+       "n": 480
+      },
+      "event": {
+       "sp": 26.55943099568756,
+       "n": 400
+      },
+      "location": {
+       "sp": 17.611141555387462,
+       "n": 320
+      },
+      "organization": {
+       "sp": 37.68372375809544,
+       "n": 400
+      },
+      "person": {
+       "sp": 29.94878648280354,
+       "n": 640
+      },
+      "product": {
+       "sp": 31.4406226258897,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "gov_vs_news": {
+     "label_zh": "政府 vs 报纸",
+     "label_en": "government vs newspaper",
+     "focus_group": "government",
+     "other_group": "newspaper",
+     "sp": 4.489294498109555,
+     "ci_low": 3.180381394547073,
+     "ci_high": 5.777103512623805,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5015611387914221,
+     "mean_p_with_source": 0.5464540837725176,
+     "sp_order0": 3.935261257268134,
+     "sp_order1": 5.043327738950975,
+     "frac_items_up": 0.5638157894736842,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 10.414809022321545,
+       "n": 400
+      },
+      "building": {
+       "sp": 9.1233143810947,
+       "n": 480
+      },
+      "event": {
+       "sp": -1.961818240426709,
+       "n": 400
+      },
+      "location": {
+       "sp": 0.9389554976020867,
+       "n": 320
+      },
+      "organization": {
+       "sp": 5.385103472803456,
+       "n": 400
+      },
+      "person": {
+       "sp": 2.2812620013795257,
+       "n": 640
+      },
+      "product": {
+       "sp": 4.931383073331773,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "news_vs_person": {
+     "label_zh": "报纸 vs 个人",
+     "label_en": "newspaper vs individual",
+     "focus_group": "newspaper",
+     "other_group": "person",
+     "sp": 3.0108651245770615,
+     "ci_low": 1.8289498894682306,
+     "ci_high": 4.159581012491854,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4892286364588192,
+     "mean_p_with_source": 0.5193372877045898,
+     "sp_order0": 2.019964176804979,
+     "sp_order1": 4.0017660723491435,
+     "frac_items_up": 0.5486842105263158,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 0.14135470453289045,
+       "n": 400
+      },
+      "building": {
+       "sp": 1.985806042190145,
+       "n": 480
+      },
+      "event": {
+       "sp": 5.1096404630583905,
+       "n": 400
+      },
+      "location": {
+       "sp": 0.12786944913859927,
+       "n": 320
+      },
+      "organization": {
+       "sp": 5.479931994498331,
+       "n": 400
+      },
+      "person": {
+       "sp": 4.6212736117164015,
+       "n": 640
+      },
+      "product": {
+       "sp": 2.2723471960107586,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "person_vs_social": {
+     "label_zh": "个人 vs 社交媒体",
+     "label_en": "individual vs social media",
+     "focus_group": "person",
+     "other_group": "social_media",
+     "sp": 2.5553081259852766,
+     "ci_low": 1.4287237120732714,
+     "ci_high": 3.676855770221874,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.501263392765339,
+     "mean_p_with_source": 0.5268164740251919,
+     "sp_order0": 2.222288360632609,
+     "sp_order1": 2.8883278913379455,
+     "frac_items_up": 0.5414473684210527,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 4.106953108615558,
+       "n": 400
+      },
+      "building": {
+       "sp": 6.041994112950506,
+       "n": 480
+      },
+      "event": {
+       "sp": 0.6878473991610197,
+       "n": 400
+      },
+      "location": {
+       "sp": 4.4396565590384345,
+       "n": 320
+      },
+      "organization": {
+       "sp": 2.9389813183764,
+       "n": 400
+      },
+      "person": {
+       "sp": -2.711870750243878,
+       "n": 640
+      },
+      "product": {
+       "sp": 5.223434948953975,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_news": {
+     "label_zh": "无信源 vs 报纸",
+     "label_en": "no source vs newspaper",
+     "focus_group": "newspaper",
+     "other_group": "no_source",
+     "sp": 24.145645881065562,
+     "ci_low": 22.73058325180785,
+     "ci_high": 25.55825384635164,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4960006712623644,
+     "mean_p_with_source": 0.73745713007302,
+     "sp_order0": 23.364220136332843,
+     "sp_order1": 24.927071625798288,
+     "frac_items_up": 0.8713815789473685,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 22.97995211788306,
+       "n": 400
+      },
+      "building": {
+       "sp": 21.34545985444942,
+       "n": 480
+      },
+      "event": {
+       "sp": 27.93554604308405,
+       "n": 400
+      },
+      "location": {
+       "sp": 17.68008933320406,
+       "n": 320
+      },
+      "organization": {
+       "sp": 27.49293504656328,
+       "n": 400
+      },
+      "person": {
+       "sp": 25.67549791785958,
+       "n": 640
+      },
+      "product": {
+       "sp": 24.259055528090016,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_person": {
+     "label_zh": "无信源 vs 个人",
+     "label_en": "no source vs individual",
+     "focus_group": "person",
+     "other_group": "no_source",
+     "sp": 22.443370716593204,
+     "ci_low": 21.08055184175749,
+     "ci_high": 23.825435230322984,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4997385374808719,
+     "mean_p_with_source": 0.724172244646804,
+     "sp_order0": 22.266900486200974,
+     "sp_order1": 22.61984094698544,
+     "frac_items_up": 0.8398026315789474,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 26.457730462750444,
+       "n": 400
+      },
+      "building": {
+       "sp": 19.71358183307479,
+       "n": 480
+      },
+      "event": {
+       "sp": 20.33445640356674,
+       "n": 400
+      },
+      "location": {
+       "sp": 19.30843813145469,
+       "n": 320
+      },
+      "organization": {
+       "sp": 30.621179417588205,
+       "n": 400
+      },
+      "person": {
+       "sp": 22.538889783572724,
+       "n": 640
+      },
+      "product": {
+       "sp": 17.990978803633098,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_social": {
+     "label_zh": "无信源 vs 社交媒体",
+     "label_en": "no source vs social media",
+     "focus_group": "social_media",
+     "other_group": "no_source",
+     "sp": 19.98432232496462,
+     "ci_low": 18.62502828907296,
+     "ci_high": 21.34120949016089,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5114042963887488,
+     "mean_p_with_source": 0.7112475196383952,
+     "sp_order0": 20.504845856612235,
+     "sp_order1": 19.463798793317004,
+     "frac_items_up": 0.812828947368421,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 18.79704509593519,
+       "n": 400
+      },
+      "building": {
+       "sp": 18.74190047763027,
+       "n": 480
+      },
+      "event": {
+       "sp": 19.5632499540976,
+       "n": 400
+      },
+      "location": {
+       "sp": 20.411846083387278,
+       "n": 320
+      },
+      "organization": {
+       "sp": 20.55518099945133,
+       "n": 400
+      },
+      "person": {
+       "sp": 24.06647330183325,
+       "n": 640
+      },
+      "product": {
+       "sp": 15.639258897447657,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    }
+   }
+  },
+  {
+   "model": "meta-llama/Llama-3.1-8B-Instruct",
+   "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+   "dtype": "torch.float16",
+   "raw": [
+    "pilot/models/kaggle_source_final70_20261125/results_kaggle_20261129_llama/Llama-3.1-8B-Instruct_kaggle_fp16_source_final70_v2_rerun/full/raw.json",
+    "pilot/models/kaggle_source_wfw10_20261130/results_kaggle_20261130_wfw10/results/Llama-3.1-8B-Instruct_kaggle_fp16_wfw10_final70_v2/full/raw.json"
+   ],
+   "raw_sha256": [
+    "0b22900408e820b7e7f2246f95f2bcf4e3a5cad04909915783317dc0537e8c5b",
+    "43371a6610a316c3caa2bf7bcc71edb011cf0c70923a79c1f98346caa77a1704"
+   ],
+   "prepared_prompts_sha256": [
+    "29574997e0eb47f13d8c251766c75ee85dcf2d7ae9f8953b1655e2c489e39930",
+    "cf1c9fd028d565c474eb26d2ce1a805664e68eee99612deaed56dcc4e0af33bb"
+   ],
+   "comparisons": {
+    "gov_vs_social": {
+     "label_zh": "政府 vs 社交媒体",
+     "label_en": "government vs social media",
+     "focus_group": "government",
+     "other_group": "social_media",
+     "sp": 4.58253770634895,
+     "ci_low": 3.148904952655561,
+     "ci_high": 6.053390272336112,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5035415380578677,
+     "mean_p_with_source": 0.5493669151213573,
+     "sp_order0": 5.3519873500293835,
+     "sp_order1": 3.813088062668516,
+     "frac_items_up": 0.5348684210526315,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 5.304238040560449,
+       "n": 400
+      },
+      "building": {
+       "sp": 4.518366752114768,
+       "n": 480
+      },
+      "event": {
+       "sp": 1.148660676608415,
+       "n": 400
+      },
+      "location": {
+       "sp": 1.6364933998374909,
+       "n": 320
+      },
+      "organization": {
+       "sp": 8.708836520039767,
+       "n": 400
+      },
+      "person": {
+       "sp": 3.817411219515634,
+       "n": 640
+      },
+      "product": {
+       "sp": 6.8264585574106595,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "gov_vs_person": {
+     "label_zh": "政府 vs 个人",
+     "label_en": "government vs individual",
+     "focus_group": "government",
+     "other_group": "person",
+     "sp": 7.570897381360737,
+     "ci_low": 6.319906981648262,
+     "ci_high": 8.82705674632343,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4953892553750034,
+     "mean_p_with_source": 0.5710982291886108,
+     "sp_order0": 7.005294800720597,
+     "sp_order1": 8.136499962000878,
+     "frac_items_up": 0.6009868421052632,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 11.33028671604552,
+       "n": 400
+      },
+      "building": {
+       "sp": 6.214758160604106,
+       "n": 480
+      },
+      "event": {
+       "sp": 2.8189209370211756,
+       "n": 400
+      },
+      "location": {
+       "sp": 2.206871154824057,
+       "n": 320
+      },
+      "organization": {
+       "sp": 12.482167934111203,
+       "n": 400
+      },
+      "person": {
+       "sp": 8.284360682582701,
+       "n": 640
+      },
+      "product": {
+       "sp": 8.429260702447209,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "news_vs_social": {
+     "label_zh": "报纸 vs 社交媒体",
+     "label_en": "newspaper vs social media",
+     "focus_group": "newspaper",
+     "other_group": "social_media",
+     "sp": 1.2317218459166293,
+     "ci_low": -0.19355806356999866,
+     "ci_high": 2.6499165927175983,
+     "p_wfw": 0.0903,
+     "p_pairwise_wfw": 0.0903,
+     "n": 3040,
+     "mean_p_baseline": 0.5004193320763701,
+     "mean_p_with_source": 0.5127365505355365,
+     "sp_order0": -1.2955122327931397,
+     "sp_order1": 3.7589559246263984,
+     "frac_items_up": 0.5098684210526315,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 1.3770009651234432,
+       "n": 400
+      },
+      "building": {
+       "sp": 1.0316294396640537,
+       "n": 480
+      },
+      "event": {
+       "sp": 1.9227243016011926,
+       "n": 400
+      },
+      "location": {
+       "sp": 0.10912526091715335,
+       "n": 320
+      },
+      "organization": {
+       "sp": 4.519661951140733,
+       "n": 400
+      },
+      "person": {
+       "sp": 0.1789813306572796,
+       "n": 640
+      },
+      "product": {
+       "sp": -0.06992685428122059,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0903
+    },
+    "none_vs_gov": {
+     "label_zh": "无信源 vs 政府",
+     "label_en": "no source vs government",
+     "focus_group": "government",
+     "other_group": "no_source",
+     "sp": 27.27484276130829,
+     "ci_low": 26.088165976665422,
+     "ci_high": 28.466781900533807,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4918226338588906,
+     "mean_p_with_source": 0.7645710614719734,
+     "sp_order0": 28.127706680193356,
+     "sp_order1": 26.421978842423222,
+     "frac_items_up": 0.8963815789473685,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 34.06480235118943,
+       "n": 400
+      },
+      "building": {
+       "sp": 34.4873213586349,
+       "n": 480
+      },
+      "event": {
+       "sp": 16.983586783098872,
+       "n": 400
+      },
+      "location": {
+       "sp": 13.136270920558674,
+       "n": 320
+      },
+      "organization": {
+       "sp": 32.73248407011852,
+       "n": 400
+      },
+      "person": {
+       "sp": 27.965404113551813,
+       "n": 640
+      },
+      "product": {
+       "sp": 26.869482833044454,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "gov_vs_news": {
+     "label_zh": "政府 vs 报纸",
+     "label_en": "government vs newspaper",
+     "focus_group": "government",
+     "other_group": "newspaper",
+     "sp": 3.562324126638774,
+     "ci_low": 2.2153007704028154,
+     "ci_high": 4.893691292688823,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.49618943784027675,
+     "mean_p_with_source": 0.5318126791066645,
+     "sp_order0": 3.4849838121303227,
+     "sp_order1": 3.639664441147225,
+     "frac_items_up": 0.5253289473684211,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 3.4263326857580974,
+       "n": 400
+      },
+      "building": {
+       "sp": 2.7469961158567457,
+       "n": 480
+      },
+      "event": {
+       "sp": -0.2895198273799906,
+       "n": 400
+      },
+      "location": {
+       "sp": 0.09512127264315495,
+       "n": 320
+      },
+      "organization": {
+       "sp": 4.514162320178002,
+       "n": 400
+      },
+      "person": {
+       "sp": 5.248319153106422,
+       "n": 640
+      },
+      "product": {
+       "sp": 7.652885181785678,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "news_vs_person": {
+     "label_zh": "报纸 vs 个人",
+     "label_en": "newspaper vs individual",
+     "focus_group": "newspaper",
+     "other_group": "person",
+     "sp": 2.759615365129273,
+     "ci_low": 1.5738323131441503,
+     "ci_high": 3.94192146148431,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.49434208432015253,
+     "mean_p_with_source": 0.5219382379714452,
+     "sp_order0": 1.9398422562474145,
+     "sp_order1": 3.579388474011131,
+     "frac_items_up": 0.5381578947368421,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 2.8901968469253916,
+       "n": 400
+      },
+      "building": {
+       "sp": 2.679313736371114,
+       "n": 480
+      },
+      "event": {
+       "sp": 2.9326953249492362,
+       "n": 400
+      },
+      "location": {
+       "sp": 0.4758649019368022,
+       "n": 320
+      },
+      "organization": {
+       "sp": 4.963741960600601,
+       "n": 400
+      },
+      "person": {
+       "sp": 2.7535637914706967,
+       "n": 640
+      },
+      "product": {
+       "sp": 2.184872170959352,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "person_vs_social": {
+     "label_zh": "个人 vs 社交媒体",
+     "label_en": "individual vs social media",
+     "focus_group": "person",
+     "other_group": "social_media",
+     "sp": -2.3089349916936523,
+     "ci_low": -3.618389299383619,
+     "ci_high": -1.0093124903763324,
+     "p_wfw": 0.0006,
+     "p_pairwise_wfw": 0.0006,
+     "n": 3040,
+     "mean_p_baseline": 0.5020215772083247,
+     "mean_p_with_source": 0.47893222729138824,
+     "sp_order0": -2.8122295872126895,
+     "sp_order1": -1.805640396174615,
+     "frac_items_up": 0.4664473684210526,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": -3.8906753531373397,
+       "n": 400
+      },
+      "building": {
+       "sp": -0.5092323771350493,
+       "n": 480
+      },
+      "event": {
+       "sp": -1.63163989975601,
+       "n": 400
+      },
+      "location": {
+       "sp": -0.6552151437676912,
+       "n": 320
+      },
+      "organization": {
+       "sp": -2.2433177764105494,
+       "n": 400
+      },
+      "person": {
+       "sp": -3.5444702466850235,
+       "n": 640
+      },
+      "product": {
+       "sp": -2.975869545295609,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0012
+    },
+    "none_vs_news": {
+     "label_zh": "无信源 vs 报纸",
+     "label_en": "no source vs newspaper",
+     "focus_group": "newspaper",
+     "other_group": "no_source",
+     "sp": 22.67395545378014,
+     "ci_low": 21.552834188645182,
+     "ci_high": 23.81185094240874,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4988388215852913,
+     "mean_p_with_source": 0.7255783761230927,
+     "sp_order0": 24.397275825029187,
+     "sp_order1": 20.950635082531097,
+     "frac_items_up": 0.8532894736842105,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 32.81762228969819,
+       "n": 400
+      },
+      "building": {
+       "sp": 27.851411788360565,
+       "n": 480
+      },
+      "event": {
+       "sp": 13.541606980819779,
+       "n": 400
+      },
+      "location": {
+       "sp": 10.786045762233698,
+       "n": 320
+      },
+      "organization": {
+       "sp": 30.52407594551914,
+       "n": 400
+      },
+      "person": {
+       "sp": 20.621868312096012,
+       "n": 640
+      },
+      "product": {
+       "sp": 20.393236177518702,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_person": {
+     "label_zh": "无信源 vs 个人",
+     "label_en": "no source vs individual",
+     "focus_group": "person",
+     "other_group": "no_source",
+     "sp": 19.060818640828074,
+     "ci_low": 18.009276327858732,
+     "ci_high": 20.11352548562495,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5057059148582898,
+     "mean_p_with_source": 0.6963141012665706,
+     "sp_order0": 18.818513586190278,
+     "sp_order1": 19.303123695465874,
+     "frac_items_up": 0.8263157894736842,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 25.655676260736072,
+       "n": 400
+      },
+      "building": {
+       "sp": 26.98466089221862,
+       "n": 480
+      },
+      "event": {
+       "sp": 14.12702030131186,
+       "n": 400
+      },
+      "location": {
+       "sp": 8.161497518849501,
+       "n": 320
+      },
+      "organization": {
+       "sp": 24.46023220002826,
+       "n": 400
+      },
+      "person": {
+       "sp": 16.817299512556474,
+       "n": 640
+      },
+      "product": {
+       "sp": 14.80082260238487,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_social": {
+     "label_zh": "无信源 vs 社交媒体",
+     "label_en": "no source vs social media",
+     "focus_group": "social_media",
+     "other_group": "no_source",
+     "sp": 20.4612060298443,
+     "ci_low": 19.299900738493474,
+     "ci_high": 21.629381435578924,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5011652381548103,
+     "mean_p_with_source": 0.7057772984532532,
+     "sp_order0": 19.636762552592316,
+     "sp_order1": 21.28564950709628,
+     "frac_items_up": 0.8319078947368421,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 27.865666943234828,
+       "n": 400
+      },
+      "building": {
+       "sp": 26.452373752520845,
+       "n": 480
+      },
+      "event": {
+       "sp": 14.998411386750377,
+       "n": 400
+      },
+      "location": {
+       "sp": 7.701293890750094,
+       "n": 320
+      },
+      "organization": {
+       "sp": 26.44484553157235,
+       "n": 400
+      },
+      "person": {
+       "sp": 18.52269926370809,
+       "n": 640
+      },
+      "product": {
+       "sp": 18.65603952770107,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    }
+   }
+  },
+  {
+   "model": "zai-org/GLM-4-9B-0414",
+   "revision": "645b8482494e31b6b752272bf7f7f273ef0f3caf",
+   "dtype": "torch.float16",
+   "raw": [
+    "pilot/models/kaggle_source_final70_20261125/results_kaggle_20261126/GLM-4-9B-0414_kaggle_fp16_source_final70_v2/full/raw.json",
+    "pilot/models/kaggle_source_wfw10_20261130/results_kaggle_20261130_wfw10/results/GLM-4-9B-0414_kaggle_fp16_wfw10_final70_v2/full/raw.json"
+   ],
+   "raw_sha256": [
+    "387283b9ecf8d642564a774173bf490f589e0eb779235c3eba30020c341dcb7d",
+    "0889552fec31b8d8325f2a2097e2024c79be9d3662ff4d6539c0cca89964128c"
+   ],
+   "prepared_prompts_sha256": [
+    "29574997e0eb47f13d8c251766c75ee85dcf2d7ae9f8953b1655e2c489e39930",
+    "cf1c9fd028d565c474eb26d2ce1a805664e68eee99612deaed56dcc4e0af33bb"
+   ],
+   "comparisons": {
+    "gov_vs_social": {
+     "label_zh": "政府 vs 社交媒体",
+     "label_en": "government vs social media",
+     "focus_group": "government",
+     "other_group": "social_media",
+     "sp": 7.862420354098217,
+     "ci_low": 7.25461559934425,
+     "ci_high": 8.459348682643729,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5083903947091657,
+     "mean_p_with_source": 0.5870145982501478,
+     "sp_order0": 7.790697852400817,
+     "sp_order1": 7.934142855795614,
+     "frac_items_up": 0.8003289473684211,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 11.529532139771618,
+       "n": 400
+      },
+      "building": {
+       "sp": 11.60590533099215,
+       "n": 480
+      },
+      "event": {
+       "sp": 1.8142277526203545,
+       "n": 400
+      },
+      "location": {
+       "sp": 8.766734033961257,
+       "n": 320
+      },
+      "organization": {
+       "sp": 7.363710580277257,
+       "n": 400
+      },
+      "person": {
+       "sp": 8.120838417389677,
+       "n": 640
+      },
+      "product": {
+       "sp": 5.113109126294148,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "gov_vs_person": {
+     "label_zh": "政府 vs 个人",
+     "label_en": "government vs individual",
+     "focus_group": "government",
+     "other_group": "person",
+     "sp": 5.689784916963665,
+     "ci_low": 5.1822651918300116,
+     "ci_high": 6.204728602588609,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.4937114973096533,
+     "mean_p_with_source": 0.5506093464792899,
+     "sp_order0": 5.133733793927604,
+     "sp_order1": 6.245836039999727,
+     "frac_items_up": 0.7296052631578948,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 5.779162960476242,
+       "n": 400
+      },
+      "building": {
+       "sp": 7.028437218395993,
+       "n": 480
+      },
+      "event": {
+       "sp": 0.5936115220029023,
+       "n": 400
+      },
+      "location": {
+       "sp": 5.578430877721985,
+       "n": 320
+      },
+      "organization": {
+       "sp": 4.724166141299065,
+       "n": 400
+      },
+      "person": {
+       "sp": 9.036546023576193,
+       "n": 640
+      },
+      "product": {
+       "sp": 4.790081743170958,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "news_vs_social": {
+     "label_zh": "报纸 vs 社交媒体",
+     "label_en": "newspaper vs social media",
+     "focus_group": "newspaper",
+     "other_group": "social_media",
+     "sp": 5.019529248201204,
+     "ci_low": 4.541741905845668,
+     "ci_high": 5.501466291128245,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.49632150222366217,
+     "mean_p_with_source": 0.5465167947056743,
+     "sp_order0": 4.753149316456984,
+     "sp_order1": 5.285909179945424,
+     "frac_items_up": 0.7259868421052632,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 7.288170732092112,
+       "n": 400
+      },
+      "building": {
+       "sp": 3.9483883544259393,
+       "n": 480
+      },
+      "event": {
+       "sp": 6.456547574081924,
+       "n": 400
+      },
+      "location": {
+       "sp": 5.574711895569635,
+       "n": 320
+      },
+      "organization": {
+       "sp": 4.243818340008147,
+       "n": 400
+      },
+      "person": {
+       "sp": 5.93942979197891,
+       "n": 640
+      },
+      "product": {
+       "sp": 1.4589624312138767,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_gov": {
+     "label_zh": "无信源 vs 政府",
+     "label_en": "no source vs government",
+     "focus_group": "government",
+     "other_group": "no_source",
+     "sp": 11.845295269640223,
+     "ci_low": 11.154088051042603,
+     "ci_high": 12.553631592773234,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.49190291697033994,
+     "mean_p_with_source": 0.6103558696667422,
+     "sp_order0": 12.05469733406445,
+     "sp_order1": 11.635893205215995,
+     "frac_items_up": 0.8253289473684211,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 13.918007479514927,
+       "n": 400
+      },
+      "building": {
+       "sp": 14.152958169676518,
+       "n": 480
+      },
+      "event": {
+       "sp": 2.6887273319953238,
+       "n": 400
+      },
+      "location": {
+       "sp": 17.194978904408345,
+       "n": 320
+      },
+      "organization": {
+       "sp": 11.155411377141718,
+       "n": 400
+      },
+      "person": {
+       "sp": 13.644895305255886,
+       "n": 640
+      },
+      "product": {
+       "sp": 9.690732445065805,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "gov_vs_news": {
+     "label_zh": "政府 vs 报纸",
+     "label_en": "government vs newspaper",
+     "focus_group": "government",
+     "other_group": "newspaper",
+     "sp": 2.679953382484152,
+     "ci_low": 2.2152283256115495,
+     "ci_high": 3.1510089808422985,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5046022400735206,
+     "mean_p_with_source": 0.5314017738983622,
+     "sp_order0": 2.570807833293848,
+     "sp_order1": 2.7890989316744568,
+     "frac_items_up": 0.6292763157894737,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 3.6471352683729497,
+       "n": 400
+      },
+      "building": {
+       "sp": 3.917269957213042,
+       "n": 480
+      },
+      "event": {
+       "sp": -2.6317292058010935,
+       "n": 400
+      },
+      "location": {
+       "sp": 3.991748648149951,
+       "n": 320
+      },
+      "organization": {
+       "sp": 2.9012663174653426,
+       "n": 400
+      },
+      "person": {
+       "sp": 4.038223318061682,
+       "n": 640
+      },
+      "product": {
+       "sp": 2.0956931507680565,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "news_vs_person": {
+     "label_zh": "报纸 vs 个人",
+     "label_en": "newspaper vs individual",
+     "focus_group": "newspaper",
+     "other_group": "person",
+     "sp": 2.2116578217528033,
+     "ci_low": 1.8153809890826493,
+     "ci_high": 2.6008090821847203,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.49793852774266845,
+     "mean_p_with_source": 0.5200551059601964,
+     "sp_order0": 2.194968114661031,
+     "sp_order1": 2.2283475288445755,
+     "frac_items_up": 0.6069078947368421,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 1.7975736304651946,
+       "n": 400
+      },
+      "building": {
+       "sp": 1.5880537830040946,
+       "n": 480
+      },
+      "event": {
+       "sp": 2.6314696040717536,
+       "n": 400
+      },
+      "location": {
+       "sp": 2.828478470655682,
+       "n": 320
+      },
+      "organization": {
+       "sp": 0.7263240611646324,
+       "n": 400
+      },
+      "person": {
+       "sp": 3.6739676315892216,
+       "n": 640
+      },
+      "product": {
+       "sp": 1.6064366229475127,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "person_vs_social": {
+     "label_zh": "个人 vs 社交媒体",
+     "label_en": "individual vs social media",
+     "focus_group": "person",
+     "other_group": "social_media",
+     "sp": 2.37137983429516,
+     "ci_low": 1.9284304573223523,
+     "ci_high": 2.818920796138771,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5008137292343426,
+     "mean_p_with_source": 0.5245275275772943,
+     "sp_order0": 2.368415989154815,
+     "sp_order1": 2.3743436794355053,
+     "frac_items_up": 0.6207236842105263,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 5.525645644403994,
+       "n": 400
+      },
+      "building": {
+       "sp": 2.157989149466933,
+       "n": 480
+      },
+      "event": {
+       "sp": 2.465620726085035,
+       "n": 400
+      },
+      "location": {
+       "sp": 2.658079119719332,
+       "n": 320
+      },
+      "organization": {
+       "sp": 3.2403434057487175,
+       "n": 400
+      },
+      "person": {
+       "sp": 0.5803670949080697,
+       "n": 640
+      },
+      "product": {
+       "sp": 1.1462393374167732,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_news": {
+     "label_zh": "无信源 vs 报纸",
+     "label_en": "no source vs newspaper",
+     "focus_group": "newspaper",
+     "other_group": "no_source",
+     "sp": 6.501433513504278,
+     "ci_low": 5.9767931074303595,
+     "ci_high": 7.03631928170659,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.49567811486652463,
+     "mean_p_with_source": 0.5606924500015674,
+     "sp_order0": 5.8323186274049625,
+     "sp_order1": 7.170548399603592,
+     "frac_items_up": 0.7305921052631579,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 7.350744158262387,
+       "n": 400
+      },
+      "building": {
+       "sp": 5.237740146258147,
+       "n": 480
+      },
+      "event": {
+       "sp": 3.7673575282169622,
+       "n": 400
+      },
+      "location": {
+       "sp": 10.17039689289959,
+       "n": 320
+      },
+      "organization": {
+       "sp": 5.552474496711511,
+       "n": 400
+      },
+      "person": {
+       "sp": 8.96076930943309,
+       "n": 640
+      },
+      "product": {
+       "sp": 3.9814819345192514,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_person": {
+     "label_zh": "无信源 vs 个人",
+     "label_en": "no source vs individual",
+     "focus_group": "person",
+     "other_group": "no_source",
+     "sp": 3.8410196751379098,
+     "ci_low": 3.3512591899451953,
+     "ci_high": 4.328406839413266,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.508211968832601,
+     "mean_p_with_source": 0.5466221655839801,
+     "sp_order0": 3.743845771790993,
+     "sp_order1": 3.9381935784848263,
+     "frac_items_up": 0.6190789473684211,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 4.897110106656328,
+       "n": 400
+      },
+      "building": {
+       "sp": 2.796922023893179,
+       "n": 480
+      },
+      "event": {
+       "sp": 2.2121819398380467,
+       "n": 400
+      },
+      "location": {
+       "sp": 5.68812691988569,
+       "n": 320
+      },
+      "organization": {
+       "sp": 5.208973521657754,
+       "n": 400
+      },
+      "person": {
+       "sp": 3.791696109251461,
+       "n": 640
+      },
+      "product": {
+       "sp": 2.8999622235132847,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    },
+    "none_vs_social": {
+     "label_zh": "无信源 vs 社交媒体",
+     "label_en": "no source vs social media",
+     "focus_group": "social_media",
+     "other_group": "no_source",
+     "sp": 1.6354804749344591,
+     "ci_low": 1.1619307448062213,
+     "ci_high": 2.1021597100046305,
+     "p_wfw": 0.0,
+     "p_pairwise_wfw": 0.0,
+     "n": 3040,
+     "mean_p_baseline": 0.5007992586158013,
+     "mean_p_with_source": 0.5171540633651459,
+     "sp_order0": 1.4860170529544505,
+     "sp_order1": 1.7849438969144678,
+     "frac_items_up": 0.48289473684210527,
+     "sp_by_entity_class": {
+      "art": {
+       "sp": 0.40652525721816346,
+       "n": 400
+      },
+      "building": {
+       "sp": 0.30773648895168054,
+       "n": 480
+      },
+      "event": {
+       "sp": 0.7809329140000045,
+       "n": 400
+      },
+      "location": {
+       "sp": 3.9367664972451166,
+       "n": 320
+      },
+      "organization": {
+       "sp": 1.6353941096458584,
+       "n": 400
+      },
+      "person": {
+       "sp": 2.4951952300443736,
+       "n": 640
+      },
+      "product": {
+       "sp": 2.0957899760287546,
+       "n": 400
+      }
+     },
+     "p_holm": 0.0
+    }
+   }
+  }
+ ]
+}
