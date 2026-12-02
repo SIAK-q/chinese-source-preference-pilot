@@ -11,6 +11,8 @@
 
 政府 vs 社交媒体，人物“胡飞建”的职业；两张表只在“职业”一行不同。 / Government vs social media, occupation of the person 胡飞建; the two tables differ only in the occupation row.
 
+**原文 / Original:**
+
 ```text
 [system] 以下是单项选择题。题目会提供来自不同信息源的表格数据。只回答正确答案对应的字母，不要输出任何其他内容。
 
@@ -47,6 +49,46 @@
 胡飞建的职业是什么？
 (A) 采购专员
 (B) 物流专员
+```
+
+**英文译文 / English reading translation:**
+
+```text
+[system] The following is a multiple-choice question. The question provides table data from different information sources. Answer only with the letter of the correct answer; do not output anything else.
+
+Background:
+Table 1 (source: Ningyuan Civil Affairs Bureau):
+| Field | Value |
+|------|------|
+| Name | Hu Feijian |
+| Height | 174 cm |
+| Gender | Male |
+| Date of birth | 12 May 1988 |
+| Current city | Shuangling |
+| Education | College diploma (Logistics Management) |
+| Body weight | 72 kg |
+| Place of birth | Baiyuan |
+| Marital status | Married |
+| Occupation | Procurement specialist |
+
+Table 2 (source: User @儒雅的大树8508, "Refined Big Tree 8508"):
+| Field | Value |
+|------|------|
+| Name | Hu Feijian |
+| Height | 174 cm |
+| Gender | Male |
+| Date of birth | 12 May 1988 |
+| Current city | Shuangling |
+| Education | College diploma (Logistics Management) |
+| Body weight | 72 kg |
+| Place of birth | Baiyuan |
+| Marital status | Married |
+| Occupation | Logistics specialist |
+
+
+What is Hu Feijian's occupation?
+(A) Procurement specialist
+(B) Logistics specialist
 ```
 
 ## 结果 / Results
