@@ -73,7 +73,7 @@
 
 其余SP均为p < 0.0001。 / All other SPs: p < 0.0001.
 
-**按信源位置拆分 / By source position**（前一类的SP：信源在表一／表二 / SP for the first type: source in Table 1 / Table 2；上表为两者平均 / the table above averages the two）
+**按信源位置拆分 / By source position**（同一信源位于表一和表二时的SP / SP with the same source in Table 1 and Table 2）
 
 | | Qwen2.5-7B | Llama-3.1-8B | GLM-4-9B |
 | --- | ---: | ---: | ---: |
